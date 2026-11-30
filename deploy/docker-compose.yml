@@ -1,0 +1,11 @@
+# 在项目根目录执行：docker compose -f deploy/docker-compose.yml up -d --build
+services:
+  fuwari:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: fuwari-blog
+    container_name: fuwari-blog
+    ports:
+      - "80:80"        # 左边是服务器端口，改成 "8080:80" 可换端口
+    restart: unless-stopped
