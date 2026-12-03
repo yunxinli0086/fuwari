@@ -1,6 +1,6 @@
 ---
 title: 那些陪我走过高三的影像
-published: 2023-08-01
+published: 2026-01-01
 description: "一些喜欢的视频与文档记录。"
 tags: [生活, 收藏]
 category: 随想

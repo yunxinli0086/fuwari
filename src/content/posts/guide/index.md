@@ -1,7 +1,7 @@
 ---
 title: 关于这个博客
-published: 2024-04-01
-description: "深空日志的自我介绍与使用说明。"
+published: 2026-01-04
+description: "CZ的记忆终端的自我介绍与使用说明。"
 image: "./cover.jpeg"
 tags: [博客, 关于]
 category: 日志
@@ -10,7 +10,7 @@ draft: false
 
 > 在数字的宇宙里，记录每一次信号。
 
-欢迎来到 **深空日志**——这个博客由 [Fuwari](https://github.com/saicaca/fuwari) 搭建，部署在 Cloudflare Pages 上。
+欢迎来到 **CZ的记忆终端**——这个博客由 [Fuwari](https://github.com/saicaca/fuwari) 搭建，部署在 Cloudflare Pages 上。
 
 ## 这里有什么
 

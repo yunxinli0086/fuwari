@@ -1,7 +1,6 @@
 ---
 title: 关于写作的一些小事
-published: 2024-05-01
-updated: 2024-12-03
+published: 2026-01-02
 description: '写作、思考，以及记录带来的复利。'
 image: ''
 tags: [思考, 写作]

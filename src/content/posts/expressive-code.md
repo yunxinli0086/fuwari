@@ -1,6 +1,6 @@
 ---
-title: 我的代码学习手记
-published: 2024-04-10
+title: 你好，访问者
+published: 2026-01-05
 description: "从零开始学编程，一些踩坑与心得。"
 tags: [编程, 学习]
 category: 技术

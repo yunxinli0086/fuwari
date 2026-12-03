@@ -1,6 +1,6 @@
 ---
 title: 记录的意义
-published: 2023-10-01
+published: 2026-01-03
 description: "写在博客开始的地方：为什么要坚持记录。"
 tags: [随笔, 记录]
 category: 日志
