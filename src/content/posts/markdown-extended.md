@@ -1,95 +1,39 @@
 ---
-title: Markdown Extended Features
+title: 关于写作的一些小事
 published: 2024-05-01
-updated: 2024-11-29
-description: 'Read more about Markdown features in Fuwari'
+updated: 2024-12-03
+description: '写作、思考，以及记录带来的复利。'
 image: ''
-tags: [Demo, Example, Markdown, Fuwari]
-category: 'Examples'
-draft: false 
+tags: [思考, 写作]
+category: 随想
+draft: false
 ---
 
-## GitHub Repository Cards
-You can add dynamic cards that link to GitHub repositories, on page load, the repository information is pulled from the GitHub API. 
+## 写作即思考
 
-::github{repo="Fabrizz/MMM-OnSpotify"}
+很多时候，我以为自己想清楚了，直到试着写下来，才发现思路里有许多漏洞。
 
-Create a GitHub repository card with the code `::github{repo="<owner>/<repo>"}`.
+写作逼着我把模糊的念头变成清晰的句子，这个过程本身就是一种深度思考。
 
-```markdown
-::github{repo="saicaca/fuwari"}
-```
+::note
+如果你无法把一个想法讲清楚，说明你还没有真正理解它。
+::
 
-## Admonitions
+## 积累的力量
 
-Following types of admonitions are supported: `note` `tip` `important` `warning` `caution`
+一天写一点点，看起来微不足道。但时间会放大一切。
 
-:::note
-Highlights information that users should take into account, even when skimming.
-:::
+- 每天进步 1%，一年后是 37 倍
+- 每天退步 1%，一年后只剩 0.03%
 
-:::tip
-Optional information to help a user be more successful.
-:::
+::tip
+不必追求一鸣惊人，坚持本身就是一种了不起。
+::
 
-:::important
-Crucial information necessary for users to succeed.
-:::
+## 给自己留一点静默
 
-:::warning
-Critical content demanding immediate user attention due to potential risks.
-:::
+信息太多，噪音太多。我试着每天留一段不接收任何输入的时间，只用来输出——写点什么，哪怕只是几行流水账。
 
-:::caution
-Negative potential consequences of an action.
-:::
-
-### Basic Syntax
-
-```markdown
-:::note
-Highlights information that users should take into account, even when skimming.
-:::
-
-:::tip
-Optional information to help a user be more successful.
-:::
-```
-
-### Custom Titles
-
-The title of the admonition can be customized.
-
-:::note[MY CUSTOM TITLE]
-This is a note with a custom title.
-:::
-
-```markdown
-:::note[MY CUSTOM TITLE]
-This is a note with a custom title.
-:::
-```
-
-### GitHub Syntax
-
-> [!TIP]
-> [The GitHub syntax](https://github.com/orgs/community/discussions/16925) is also supported.
-
-```
-> [!NOTE]
-> The GitHub syntax is also supported.
-
-> [!TIP]
-> The GitHub syntax is also supported.
-```
-
-### Spoiler
-
-You can add spoilers to your text. The text also supports **Markdown** syntax.
-
-The content :spoiler[is hidden **ayyy**]!
-
-```markdown
-The content :spoiler[is hidden **ayyy**]!
-
-```
+::important
+注意力是这个时代最稀缺的资源，把它留给自己真正在乎的事。
+::

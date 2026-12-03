@@ -1,28 +1,28 @@
 ---
-title: Include Video in the Posts
+title: 那些陪我走过高三的影像
 published: 2023-08-01
-description: This post demonstrates how to include embedded video in a blog post.
-tags: [Example, Video]
-category: Examples
+description: "一些喜欢的视频与文档记录。"
+tags: [生活, 收藏]
+category: 随想
 draft: false
 ---
 
-Just copy the embed code from YouTube or other platforms, and paste it in the markdown file.
+学习累了的时候，会看一些视频放松。
 
-```yaml
----
-title: Include Video in the Post
-published: 2023-10-19
-// ...
----
+## 嵌入视频的方法
 
-<iframe width="100%" height="468" src="https://www.youtube.com/embed/5gIf0_xpFPI?si=N1WTorLKL0uwLsU_" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+在 Markdown 里直接粘贴平台的嵌入代码即可，比如 B 站：
+
+```html
+<iframe src="//player.bilibili.com/player.html?bvid=BV1fK4y1s7Qf&p=1" allowfullscreen></iframe>
 ```
 
-## YouTube
+## 关于分享
 
-<iframe width="100%" height="468" src="https://www.youtube.com/embed/5gIf0_xpFPI?si=N1WTorLKL0uwLsU_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+> 好的内容值得被看见，也值得被记住。
 
-## Bilibili
+这里会慢慢收集一些对我有启发的影像资料——纪录片、公开课、或是某个让我停下来思考片刻的片段。
 
-<iframe width="100%" height="468" src="//player.bilibili.com/player.html?bvid=BV1fK4y1s7Qf&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"> </iframe>
+::note
+参考资料整理中，后续会持续更新。
+::

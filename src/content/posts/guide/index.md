@@ -1,51 +1,29 @@
 ---
-title: Simple Guides for Fuwari
+title: 关于这个博客
 published: 2024-04-01
-description: "How to use this blog template."
+description: "深空日志的自我介绍与使用说明。"
 image: "./cover.jpeg"
-tags: ["Fuwari", "Blogging", "Customization"]
-category: Guides
+tags: [博客, 关于]
+category: 日志
 draft: false
 ---
 
-> Cover image source: [Source](https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/208fc754-890d-4adb-9753-2c963332675d/width=2048/01651-1456859105-(colour_1.5),girl,_Blue,yellow,green,cyan,purple,red,pink,_best,8k,UHD,masterpiece,male%20focus,%201boy,gloves,%20ponytail,%20long%20hair,.jpeg)
+> 在数字的宇宙里，记录每一次信号。
 
-This blog template is built with [Astro](https://astro.build/). For the things that are not mentioned in this guide, you may find the answers in the [Astro Docs](https://docs.astro.build/).
+欢迎来到 **深空日志**——这个博客由 [Fuwari](https://github.com/saicaca/fuwari) 搭建，部署在 Cloudflare Pages 上。
 
-## Front-matter of Posts
+## 这里有什么
 
-```yaml
----
-title: My First Blog Post
-published: 2023-09-09
-description: This is the first post of my new Astro blog.
-image: ./cover.jpg
-tags: [Foo, Bar]
-category: Front-end
-draft: false
----
-```
+- **技术**：编程学习过程中的笔记与心得
+- **生活**：高三日常里的所思所想
+- **随想**：关于成长、关于未来的一些思考
 
-| Attribute     | Description                                                                                                                                                                                                 |
-|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `title`       | The title of the post.                                                                                                                                                                                      |
-| `published`   | The date the post was published.                                                                                                                                                                            |
-| `description` | A short description of the post. Displayed on index page.                                                                                                                                                   |
-| `image`       | The cover image path of the post.<br/>1. Start with `http://` or `https://`: Use web image<br/>2. Start with `/`: For image in `public` dir<br/>3. With none of the prefixes: Relative to the markdown file |
-| `tags`        | The tags of the post.                                                                                                                                                                                       |
-| `category`    | The category of the post.                                                                                                                                                                                   |
-| `draft`        | If this post is still a draft, which won't be displayed.                                                                                                                                                    |
+## 关于博主
 
-## Where to Place the Post Files
+一名普通的高三学生，热爱编程、音乐与一切有趣的事物。相信记录的力量，相信积累会带来改变。
 
+::github{repo="saicaca/fuwari"}
 
-
-Your post files should be placed in `src/content/posts/` directory. You can also create sub-directories to better organize your posts and assets.
-
-```
-src/content/posts/
-├── post-1.md
-└── post-2/
-    ├── cover.png
-    └── index.md
-```
+::tip
+用 RSS 订阅，可以第一时间收到新的文章。
+::
