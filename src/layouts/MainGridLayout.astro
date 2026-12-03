@@ -57,6 +57,13 @@ const mainPanelTop = siteConfig.banner.enable
                   src={siteConfig.banner.src} position={siteConfig.banner.position}
     >
     </ImageWrapper>
+    <!-- 横幅上的站名大字，仅首页显示 -->
+    <div id="banner-title-layer">
+        <div class="banner-title-inner">
+            <h1 class="banner-title-main">{siteConfig.title}</h1>
+            <p class="banner-title-sub">{siteConfig.subtitle}</p>
+        </div>
+    </div>
 </div>}
 
 <!-- Main content -->
@@ -123,3 +130,54 @@ const mainPanelTop = siteConfig.banner.enable
     </div>
 </div>
 </Layout>
+
+<style is:global>
+/* ===== 横幅上的站名大字（叠加在图片上，仅首页显示） ===== */
+#banner-title-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding: 0 clamp(1.5rem, 6vw, 5.5rem) clamp(6.5rem, 12vh, 8rem);
+    pointer-events: none;
+}
+.banner-title-inner {
+    max-width: 92%;
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 1s ease 0.35s, transform 1s cubic-bezier(0.22, 1, 0.36, 1) 0.35s;
+}
+.is-home .banner-title-inner,
+body.is-home .banner-title-inner,
+body.lg\:is-home .banner-title-inner {
+    opacity: 1;
+    transform: translateY(0);
+}
+.banner-title-main {
+    margin: 0;
+    font-size: clamp(2rem, 6.5vw, 4.2rem);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: 0.01em;
+    color: #fff;
+    text-shadow: 0 3px 30px rgba(0, 0, 0, 0.6), 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+.banner-title-sub {
+    margin: 0.65rem 0 0;
+    font-size: clamp(0.78rem, 2vw, 1.1rem);
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    color: rgba(255, 255, 255, 0.92);
+    text-shadow: 0 2px 16px rgba(0, 0, 0, 0.6), 0 1px 5px rgba(0, 0, 0, 0.5);
+}
+/* 非首页（含文章页短横幅）不显示大字，避免与主内容重叠 */
+body:not(.is-home):not(.lg\:is-home) #banner-title-layer { opacity: 0; }
+@media (max-width: 1023px) {
+    /* 移动端 Fuwari 不添加 is-home 类，改为始终显示（首页横幅足够高） */
+    #banner-title-layer { padding-bottom: clamp(5.5rem, 10vh, 7rem); }
+}
+</style>
