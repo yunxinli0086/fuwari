@@ -1,9 +1,29 @@
-# About
-This is the demo site for [Fuwari](https://github.com/saicaca/fuwari).
+---
+title: 关于
+---
+
+# 关于我
+
+你好，我是 **深空旅人**，这个博客的建造者。
+
+> 在数字的宇宙里，记录每一次信号。
+
+## 我在做什么
+
+- 写代码，也写文字
+- 对科幻、技术与一切未知的事物保持好奇
+- 相信记录的力量，相信积累会产生复利
+
+## 关于这个站点
+
+**深空日志** 基于 [Fuwari](https://github.com/saicaca/fuwari) 搭建，部署在 Cloudflare Pages 上。它是一个完全属于我自己的角落——不追求流量，只追求真诚的表达。
 
 ::github{repo="saicaca/fuwari"}
 
-> ### Sources of images used in this site
-> - [Unsplash](https://unsplash.com/)
-> - [星と少女](https://www.pixiv.net/artworks/108916539) by [Stella](https://www.pixiv.net/users/93273965)
-> - [Rabbit - v1.4 Showcase](https://civitai.com/posts/586908) by [Rabbit_YourMajesty](https://civitai.com/user/Rabbit_YourMajesty)
+## 联系我
+
+如果你对我的文字感兴趣，或者只是想打个招呼，欢迎通过页面下方的链接找到我。
+
+::tip
+星光不问赶路人，时光不负有心人。
+::
